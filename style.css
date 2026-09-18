@@ -238,3 +238,90 @@ body {
 .logo img {
   width: 35px;
 }
+
+.language-select {
+  width: auto;
+  min-width: 105px;
+}
+
+.navbar-toggler {
+  border-color: rgba(255, 255, 255, 0.65);
+}
+
+@media (max-width: 991.98px) {
+  body {
+    overflow-x: hidden;
+  }
+
+  .navbar {
+    padding: 0.5rem 1rem !important;
+  }
+
+  .navbar .container {
+    max-width: 100%;
+  }
+
+  .home,
+  .about {
+    height: auto;
+    min-height: 0;
+  }
+
+  .home {
+    padding-bottom: 1.5rem;
+  }
+
+  .home_right {
+    width: 100%;
+  }
+
+  .home_right h2 {
+    font-size: 1.35rem;
+  }
+
+  .about {
+    padding: 0.75rem;
+  }
+
+  .about p {
+    font-size: 1rem;
+  }
+
+  .project,
+  .lang,
+  .contact {
+    width: 100%;
+  }
+
+  .contact {
+    height: auto;
+    min-height: 120px;
+  }
+
+  .logo {
+    flex-wrap: wrap;
+    justify-content: center !important;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .navbar-brand {
+    font-size: 1.2rem !important;
+  }
+
+  .home_left img {
+    width: 150px;
+  }
+
+  .wave-text {
+    font-size: 1.35rem !important;
+  }
+
+  .progress {
+    height: 24px;
+  }
+
+  .card-title p {
+    font-size: 0.9rem;
+  }
+}
