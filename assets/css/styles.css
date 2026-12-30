@@ -1,23 +1,7 @@
-
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Syne:wght@400..800&display=swap");
-
 
 :root {
   --header-height: 3.5rem;
-  /*========== Colors ==========*/
-  /*Color mode HSL(hue, saturation, lightness)*/
-  /* 
-      Change favorite color:
-
-      Default (Green): hsl(110, 75%, 60%)
-      Blue: hsl(220, 80%, 60%) - Pink: hsl(300, 80%, 65%)
-      Purple: hsl(255, 80%, 65%) - Cyan: hsl(180, 60%, 60%)
-      Orange: hsl(15, 80%, 65%) - Red: hsl(358, 80%, 55%)
-
-      For more colors visit: https://htmlcolorcodes.com/
-      -> Choose any color 
-      -> Copy the color mode (HSL)
-  */
   --hue: 110;
   --first-color: hsl(var(--hue), 75%, 60%);
   --gradient-color: linear-gradient(
@@ -36,7 +20,7 @@
 
   --body-font: "Poppins", sans-serif;
   --second-font: "Syne", sans-serif;
-  --biggest-font-size: 2rem;
+  --biggest-font-size: 5rem;
   --bigger-font-size: 1.75rem;
   --h1-font-size: 1.5rem;
   --h2-font-size: 1.25rem;
@@ -53,31 +37,16 @@
   --z-fixed: 100;
 }
 
-@media (width >= 1150px) {
-  :root {
-    --biggest-font-size: 5rem;
-    --bigger-font-size: 3rem;
-    --h1-font-size: 2.25rem;
-    --h2-font-size: 1.5rem;
-    --h3-font-size: 1.25rem;
-    --normal-font-size: 1rem;
-    --small-font-size: 0.875rem;
-    --smaller-font-size: 0.813rem;
-  }
-}
-
+/*=============== BASE ===============*/
 * {
   box-sizing: border-box;
   padding: 0;
   margin: 0;
-  /* border: 2px solid lightgreen; */
-  
 }
 
 html {
   scroll-behavior: smooth;
 }
-
 
 body,
 input,
@@ -113,15 +82,8 @@ h4 {
 ul {
   list-style: none;
 }
-
 a {
   text-decoration: none;
-}
-
-img {
-  display: block;
-  max-width: 100%;
-  height: auto;
 }
 
 .container {
@@ -153,7 +115,7 @@ img {
   overflow: hidden;
 }
 
-/*=============== BLOB ===============*/
+/*=============== BLOBS ===============*/
 .blobSmall,
 .blob-big {
   background-color: var(--first-color);
@@ -174,6 +136,7 @@ img {
   filter: blur(100px);
 }
 
+/*=============== HEADER & NAV ===============*/
 .header {
   position: fixed;
   width: 100%;
@@ -198,26 +161,17 @@ img {
   font-size: 2rem;
 }
 
-.nav__toggle {
+.nav__toggle,
+.nav__close {
   color: var(--white-color);
   font-size: 1.5rem;
   cursor: pointer;
 }
 
-
-@media (width <= 1150px) {
-  .nav__menu {
-    position: fixed;
-    top: 0;
-    right: -120%;
-    width: 80%;
-    height: 100%;
-    background-color: hsla(var(--hue), 8%, 10%, 0.4);
-    backdrop-filter: blur(24px);
-    padding: 6rem 2rem 2rem 3rem;
-    z-index: var(--z-fixed);
-    transition: right 0.4s;
-  }
+.nav__close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
 }
 
 .nav__list {
@@ -237,21 +191,6 @@ img {
   color: var(--first-color);
 }
 
-.nav__link::after {
-  content: "";
-  position: absolute;
-  width: 6px;
-  height: 6px;
-  background-color: var(--first-color);
-  border-radius: 50%;
-  top: 0;
-  left: -1rem;
-  bottom: 0;
-  margin-block: auto;
-  opacity: 0;
-  transition: opacity 0.4s;
-}
-
 .nav__contact {
   display: inline-flex;
   background-color: var(--first-color);
@@ -266,142 +205,123 @@ img {
   box-shadow: 0 8px 24px hsla(var(--hue), 75%, 60%, 0.3);
 }
 
-.nav__close {
-  position: absolute;
-  color: var(--white-color);
-  top: 1rem;
-  right: 1rem;
-  font-size: 1.5rem;
-  cursor: pointer;
-}
-
-/* Show menu */
 .show-menu {
   right: 0;
 }
 
-/* Change header styles */
-
-/* Active link */
-
-/* Navigation for mobile devices <> */
-
-/* Show menu */
-
-/* Change header styles */
-
-/* Active link */
-
 /*=============== HOME SECTION ===============*/
-.home{
+.home {
   position: relative;
 }
 
-.home .blobSmall:nth-child(1){
+.home .blobSmall:nth-child(1) {
   top: -2rem;
   left: -2rem;
 }
-
-.home .blobSmall:nth-child(2){
+.home .blobSmall:nth-child(2) {
   top: 11rem;
   right: -4rem;
 }
 
-.home__container{
+.home__container {
   padding-block: 2.5rem 3rem;
   row-gap: 7rem;
 }
 
-.home__data{
+.home__data {
   text-align: center;
   color: var(--white-color);
 }
 
-.home__subtitle{
-  font-size: var(--h3-font-size);
+.home__subtitle {
   margin-bottom: 1rem;
 }
 
-.home_title{
+.home__title {
   font-size: var(--biggest-font-size);
-  margin-bottom: .5rem;
+  margin-bottom: 0.5rem;
 }
 
-.home__title span{
+.home__title span {
   color: var(--first-color);
 }
 
-.home__box-1,
-.home__box-2,
-.home__box-3{
-  width: 210px;
-  height: 250px;
-  border-radius: 1.5rem;
-}
-
-.home__images{
+.home__images {
   position: relative;
   justify-self: center;
   margin-top: 1.5rem;
 }
 
-.home__box-1{
+.home__box-1,
+.home__box-2,
+.home__box-3 {
+  width: 210px;
+  height: 250px;
+  border-radius: 1.5rem;
+}
+
+.home__box-1 {
   background-color: hsl(var(--hue), 25%, 32%);
 }
 
-.home__box-2{
+.home__box-2 {
   background-color: var(--white-color);
   position: absolute;
-  left: .75rem;
-  bottom: .75rem;
+  left: 0.75rem;
+  bottom: 0.75rem;
   rotate: 5deg;
 }
 
-.home__box-3{
-  background: linear-gradient(180deg,
-  hsl(var(--hue),75%,85%)0%,
-  hsl(var(--hue),75%,60%)100%);
-  position:absolute;
+.home__box-3 {
+  background: linear-gradient(
+    180deg,
+    hsl(var(--hue), 75%, 85%) 0%,
+    hsl(var(--hue), 75%, 60%) 100%
+  );
+  position: absolute;
   left: 1.5rem;
   bottom: 1.5rem;
   rotate: 10deg;
 }
 
-.home__img{
+/* MOBILE IMAGE SIZE */
+.home__img {
   position: absolute;
-  width: 210px;
   bottom: 2.5rem;
-  right: -1.1rem;
+  right: -1.3rem;
   rotate: 2deg;
-  mask-image: linear-gradient(to bottom,
-  hsla(var(--hue),75%,60%),70%,
-  transparent 100%);
+  width: 210px;
+  max-width: none;
+  mask-image: linear-gradient(
+    to bottom,
+    hsla(var(--hue), 75%, 60%) 70%,
+    transparent 100%
+  );
 }
 
-.home__circle{
+.home__circle {
   position: absolute;
   right: -2rem;
   bottom: -3.5rem;
   width: 100px;
   height: 100px;
-  border: 20px solid hsla(var(--hue), 24%, 4%, .5);
+  border: 20px solid hsla(var(--hue), 24%, 4%, 0.5);
   border-radius: 50%;
   display: grid;
   place-items: center;
 }
 
-.home__circle::after{
-  content: '';
+.home__circle::after {
+  content: "";
   width: 100px;
   height: 100px;
   position: absolute;
   mask-image: radial-gradient(circle, transparent 30px, #000 0);
   backdrop-filter: blur(4px);
   border-radius: 50%;
-
 }
 
-.home__arrow{
+.home__arrow {
   display: grid;
   place-items: center;
   width: 40px;
@@ -413,94 +333,88 @@ img {
   z-index: 10;
 }
 
-.home__text{
+.home__text {
   z-index: 10;
   color: var(--white-color);
-  font: var(--font-semi-bold) var(--smaller-font-size) var(--second-font); 
+  font: var(--font-semi-bold) var(--smaller-font-size) var(--second-font);
   position: absolute;
   width: 100px;
   height: 100px;
   animation: rotate-text 8s linear infinite;
 }
 
-
-
-.home__text span{
+.home__text span {
   position: absolute;
-  transform-origin:0 46px;
+  transform-origin: 0 46px;
   left: 50%;
   top: 5px;
 }
 
-.home__images .blob-big{
+.home__images .blob-big {
   top: -1.5rem;
   left: 0;
   right: 0;
   justify-self: center;
 }
 
-/* Circular text animation */
 @keyframes rotate-text {
-  0%{
+  0% {
     transform: rotate(0);
   }
-  100%{
-    transform:rotate(360deg);
+  100% {
+    transform: rotate(360deg);
   }
 }
 
+/*=============== BREAKPOINTS (ALL RESPONSIVE RULES HERE) ===============*/
 
+/* Mobile Menu */
+@media (width <= 1150px) {
+  .nav__menu {
+    position: fixed;
+    top: 0;
+    right: -120%;
+    width: 80%;
+    height: 100%;
+    background-color: hsla(var(--hue), 8%, 10%, 0.4);
+    backdrop-filter: blur(24px);
+    padding: 6rem 2rem 2rem 3rem;
+    z-index: var(--z-fixed);
+    transition: right 0.4s;
+  }
 
-/*=============== BUTTON ===============*/
+  .home__title{
+    font-size: 2rem;
+  }
+}
 
-/*=============== ABOUT SECTION ===============*/
-
-/*=============== WORK SECTION ===============*/
-
-/* Swiper class */
-
-/*=============== SERVICES SECTION ===============*/
-
-/* Hide services info */
-
-/* Rotate icon */
-
-/*=============== SKILLS SECTION ===============*/
-
-/*=============== TESTIMONIALS SECTION ===============*/
-
-/* Infinite scroll animation */
-
-/*=============== CONTACT SECTION ===============*/
-
-/*=============== FOOTER ===============*/
-
-/*=============== SCROLL BAR ===============*/
-
-/*=============== SCROLL UP ===============*/
-
-/* Show Scroll Up */
-
-/*=============== BREAKPOINTS ===============*/
-/* For medium devices <> */
+/* Medium Devices */
 @media (width >= 540px) {
   .nav__menu {
     width: 50%;
   }
-
-  .home__container{
+  .home__container {
     grid-template-columns: 400px;
     justify-content: center;
   }
-
 }
 
-/* For large devices <> */
+/* Large / Desktop Devices */
 @media (width >= 1150px) {
+  :root {
+    --biggest-font-size: 5rem;
+    --bigger-font-size: 3rem;
+    --h1-font-size: 2.25rem;
+    --h2-font-size: 1.5rem;
+    --h3-font-size: 1.25rem;
+    --normal-font-size: 1rem;
+    --small-font-size: 0.875rem;
+    --smaller-font-size: 0.813rem;
+  }
+
   .container {
     margin-inline: auto;
   }
-
   .section {
     padding-block: 7rem 2rem;
   }
@@ -508,13 +422,12 @@ img {
     margin-bottom: 3rem;
   }
 
-  .blobSmall{
+  .blobSmall {
     width: 150px;
     height: 150px;
     filter: blur(100px);
   }
-
-  .blob-big{
+  .blob-big {
     width: 250px;
     height: 250px;
     filter: blur(150px);
@@ -522,7 +435,6 @@ img {
 
   .nav {
     height: calc(var(--header-height) + 2rem);
-    align-items: center;
   }
   .nav__toggle,
   .nav__close {
@@ -537,51 +449,38 @@ img {
     column-gap: 4rem;
   }
 
-  .home__container{
+  .home__container {
     grid-template-columns: 800px;
-
   }
-
-  .home__subtitle{
+  .home__subtitle {
     font-size: var(--h2-font-size);
     margin-bottom: 2rem;
   }
 
-  .home__name{
-    margin-bottom: 1rem;
-  }
-
   .home__box-1,
   .home__box-2,
-  .home__box-3{
+  .home__box-3 {
     width: 250px;
     height: 300px;
   }
 
-  .home__img{
-    width: 230px;
+  /* DESKTOP IMAGE SIZE */
+  .home__img {
+    width: 250px;
   }
 
-  .home__circle{
+  .home__circle {
     right: -3rem;
     bottom: -1.5rem;
   }
-
-  .home__images .blob-big{
+  .home__images .blob-big {
     top: -8rem;
   }
-
-  .home .blobSmall:nth-child(1){
+  .home .blobSmall:nth-child(1) {
     top: -3rem;
     left: -3rem;
   }
-
-  .home .blobSmall:nth-child(2){
+  .home .blobSmall:nth-child(2) {
     top: 2rem;
   }
 }
-/* 38:26 */
-
-/* For 2K resolutions <> */
-
-/* Custom cursor is hidden for mobile devices */
