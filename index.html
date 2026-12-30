@@ -2,476 +2,158 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <meta
+      name="description"
+      content="Experienced professional offering high-quality digital and creative services. Discover my portfolio and work with me to turn your ideas into impactful results."
+    />
+    <meta name="robots" content="index, follow" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Seanlong Portfolio</title>
+
+    <link rel="shortcut icon" href="assets/img/logo.png" type="image/x-icon" />
+
     <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
       rel="stylesheet"
-      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
-      crossorigin="anonymous"
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
     />
+
     <link
-      href="https://fonts.googleapis.com/css2?family=Angkor&family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Caveat:wght@400..700&family=Comic+Relief:wght@400;700&family=Dosis:wght@200..800&family=Fasthand&display=swap"
       rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
     />
-    <link rel="stylesheet" href="style.css" />
-    <style>
-      html {
-        scroll-behavior: smooth;
-      }
-      .btn:hover {
-        color: #32cd32;
-      }
-    </style>
+
+    <link rel="stylesheet" href="assets/css/styles.css" />
+
+    <title>Seanlong Portfolio | Home</title>
   </head>
-  <body
-    data-bs-spy="scroll"
-    data-bs-target=".navbar"
-    data-bs-offset="100"
-    style="background-color: #f5f5f5"
-  >
-    <!-- <div class="container"> -->
-    <nav
-      class="navbar navbar-expand navbar-dark fixed-top justify-content-end pe-4"
-      style="background-color: #2e8b57"
-    >
-      <div class="container">
-        <a
-          href="#s1"
-          class="navbar-brand ps-4"
-          style="color: white; font-size: 25px"
-        >
-          <!-- <img
-            src="woo.jpeg"
-            class="img-fluid"
-            style="width: 60px; border-radius: 70px"
-            alt=""
-          /> -->
-          Seanlong
-          <img
-            alt="United States"
-            style="width: 25px"
-            src="https://purecatamphetamine.github.io/country-flag-icons/3x2/KH.svg"
-          />
-        </a>
-        <!-- <div class="container"> -->
-        <ul class="navbar-nav">
-          <li class="nav-item">
-            <a href="#s1" class="nav-link btn">Home</a>
-          </li>
-          <li class="nav-item">
-            <a href="#s2" class="nav-link btn">About</a>
-          </li>
-          <li class="nav-item">
-            <a href="#s3" class="nav-link btn">Contact</a>
-          </li>
-        </ul>
-      </div>
-      <!-- </div> -->
-    </nav>
-    <!-- </div> -->
-    <br /><br />
-    <br /><br />
+  <body>
+    <!--==================== HEADER & NAV ====================-->
+    <header class="header" id="header">
+      <nav class="nav container">
+        <a href="/index.html" class="nav__logo">Seanlong</a>
 
-    <div id="s1" class="container home">
-      <div>
-        <h3 class="text-center pt-4 " style="font-size: 25px">
-          <span>W</span>
-          <span>e</span>
-          <span>l</span>
-          <span>c</span>
-          <span>o</span>
-          <span>m</span>
-          <span>e</span>
-          <span> </span>
-          <span>T</span>
-          <span>o</span>
-          <span> </span>
-          <span>M</span>
-          <span>y</span>
-          <span> </span>
-          <span>P</span>
-          <span>o</span>
-          <span>r</span>
-          <span>t</span>
-          <span>f</span>
-          <span>o</span>
-          <span>l</span>
-          <span>i</span>
-          <span>o</span>
-        </h3>
-      </div>
-      <div class="container home_left d-flex justify-content-center p-3">
-        <img
-          class="rounded-circle"
-          src="assets/Long-(white).jpg"
-          alt="Seanlong photo"
-        />
-      </div>
-      <br />
-      <div class="container home_right">
-        <h2><strong>Hello</strong>! My name is Sao Seanlong!</h2>
-        <h3>I am a <span class="loading-text">web developer!</span></h3>
-      </div>
-    </div>
-    <br /><br />
+        <div class="nav__menu" id="nav-menu">
+          <ul class="nav__list">
+            <li>
+              <a href="#home" class="nav__link active-link">Home</a>
+            </li>
 
-    <div id="s2" class="container about">
-      <ul>
-        <li style="font-size: 25px"><strong>Personal Information</strong></li>
-        <p>
-          Very very greeting users! First of all I would like to say thanks you
-          for exporing my portfolio!
-        </p>
-        <p>
-          My name is <strong>Sao Seanlong</strong>. I am a begginer
-          <i>developer!</i> I am building this portfolio for showing you my
-          skills. Which project I have done. The project I do is simple project!
-        </p>
-        <p>
-          Currently I build this portfolio for preparing my opportunities of the
-          tech company!
-        </p>
-        <br />
-        <li style="font-size: 25px"><strong>My skills</strong></li>
-        <p class="mb-1">
-          Here are some of language that I have learnt! And now I still learning
-          them.
-        </p>
-        <div class="container">
-          <div class="progress">
-            <div
-              class="progress-bar progress-bar-striped progress-bar-animated green"
-              style="width: 65%"
-            >
-              HTML
-            </div>
-          </div>
-          <div class="progress">
-            <div
-              class="progress-bar progress-bar-striped progress-bar-animated green"
-              style="width: 45%"
-            >
-              CSS
-            </div>
-          </div>
-          <div class="progress">
-            <div
-              class="progress-bar progress-bar-striped progress-bar-animated green"
-              style="width: 25%"
-            >
-              JavaScript
-            </div>
-          </div>
-          <div class="progress">
-            <div
-              class="progress-bar progress-bar-striped progress-bar-animated green"
-              style="width: 50%"
-            >
-              Boostrap
-            </div>
-          </div>
-          <div class="progress">
-            <div
-              class="progress-bar progress-bar-striped progress-bar-animated green"
-              style="width: 85%"
-            >
-              Java
-            </div>
-          </div>
-          <div class="progress">
-            <div
-              class="progress-bar progress-bar-striped progress-bar-animated green"
-              style="width: 55%"
-            >
-              Python
-            </div>
-          </div>
-          <div class="progress">
-            <div
-              class="progress-bar progress-bar-striped progress-bar-animated green"
-              style="width: 40%"
-            >
-              SQL
-            </div>
-          </div>
-        </div>
-        <div class="container">
-          <button
-            data-bs-toggle="collapse"
-            class="btn"
-            style="background-color: gray; color: white"
-            data-bs-target="#pop"
-          >
-            Total ↧
+            <li>
+              <a href="#work" class="nav__link">Works</a>
+            </li>
+
+            <li>
+              <a href="#service" class="nav__link">My Services</a>
+            </li>
+
+            <li>
+              <a href="#skills" class="nav__link">Skills</a>
+            </li>
+
+            <li>
+              <a href="#contact" class="nav__contact">Contact me</a>
+            </li>
+          </ul>
+
+          <!-- Close -->
+          <button class="nav__close" id="nav-close" aria-label="Close menu">
+            <i class="ri-close-large-line"></i>
           </button>
-          <div id="pop" class="collapse">
-            <span>Web: HTML/CSS/Javascript/Boostrap</span><br />
-            <span>Database: SQL</span><br />
-            <span>Proramming: Java/Python/C++/C</span>
+        </div>
+
+        <!-- Toggle -->
+        <button class="nav__toggle" id="nav-toggle" aria-label="Toggle menu">
+          <i class="ri-menu-line"></i>
+        </button>
+      </nav>
+    </header>
+
+    <!--==================== MAIN ====================-->
+    <main class="main">
+      <!-- CUSTOM CURSOR -->
+
+      <!--==================== HOME SECTION ====================-->
+      <section class="home section" id="home">
+        <div class="blobSmall"></div>
+        <div class="blobSmall"></div>
+
+        <div class="home__container container grid">
+          <div class="home__data">
+            <h3 class="home__subtitle">
+              Hi! I'm Seanlong - Based on Cambodia.
+            </h3>
+            <h1 class="home__title">
+              Creative Designer & <br />
+              <span id="home-typed">Web Developer</span>
+            </h1>
+
+            <p class="home_description">
+              I build designs and websites solve the problem.
+            </p>
           </div>
         </div>
-        <div class="container">
-          <span
-            class="spinner-border text-success"
-            style="width: 15px; height: 15px"
-          ></span>
-          <span>More Language</span>
+
+        <div class="home__images">
+          <div class="home__box-1"></div>
+          <div class="home__box-2"></div>
+          <div class="home__box-3"></div>
+
+          <img
+            src="assets/img/me.png"
+            alt="It's me Seanlong"
+            class="home__img"
+          />
+
+          <div class="home__circle">
+            <span class="home__text" id="home-text">
+              EXPLORE - MORE - LET'S -
+            </span>
+
+            <a href="#about" class="home__arrow">
+              <i class="ri-arrow-down-line"></i>
+            </a>
+          </div>
+
+          <div class="blob-big"></div>
         </div>
-      </ul>
+      </section>
 
-      <!-- project section -->
-      <div class="container project">
-        <div class="bg-black p-1 mb-1" style="border-radius: 100px">
-          <h2 class="text-center neon-text">My projects</h2>
-        </div>
-        <div class="row g-4 justify-content-center">
-          <!-- card 1 -->
-          <div class="col-12 col-md-4">
-            <div class="card h-100 w-100" style="width: 120px">
-              <img
-                src="projects/Temperature Convert/Picture/Card_Img.png"
-                alt=""
-                class="card-img-top img-fluid"
-                style="object-fit: cover; height: 100px"
-              />
-              <div class="card-body" style="padding: 4px">
-                <div class="card-title">
-                  <p style="padding-left: 10px">
-                    <strong>Temperature Converter</strong>
-                  </p>
-                  <p class="card-text text-center" style="font-size: 12px">
-                    It will convert into any temperature!
-                  </p>
-                  <a href="projects/Temperature Convert/index.html" class="btn"
-                    >View ↗</a
-                  >
-                </div>
-              </div>
-            </div>
-          </div>
+      <!--==================== ABOUT SECTION ====================-->
+      <section class="about section"></section>
 
-          <div class="col-12 col-md-4">
-            <div class="card h-100 w-100">
-              <img
-                src="projects/Age Calculator/img/logo.png"
-                alt=""
-                class="card-img-top img-fluid"
-                style="object-fit: cover; height: 100px"
-              />
-              <div class="card-body" style="padding: 4px">
-                <div class="card-title">
-                  <p style="padding-left: 10px">
-                    <strong>Age Calculator</strong>
-                  </p>
-                  <p class="card-text text-center" style="font-size: 12px">
-                    This project will calculate your age!
-                  </p>
-                  <a href="projects/Age Calculator/index.html" class="btn"
-                    >View ↗</a
-                  >
-                </div>
-              </div>
-            </div>
-          </div>
+      <!--==================== WORK SECTION ====================-->
+      <section class="work section" id="work"></section>
 
-          <div class="col-12 col-md-4">
-            <div class="card h-100 w-100" style="width: 120px">
-              <img
-                src="projects/MoneyConverter/img/card_img.png"
-                alt=""
-                class="card-img-top img-fluid"
-                style="object-fit: cover; height: 100px"
-              />
-              <div class="card-body" style="padding: 4px">
-                <div class="card-title">
-                  <p style="padding-left: 10px">
-                    <strong>Money Converter</strong>
-                  </p>
-                  <p class="card-text text-center" style="font-size: 12px">
-                    This project will convert into currency you want!
-                  </p>
-                  <a href="projects/MoneyConverter/index.html" class="btn"
-                    >View ↗</a
-                  >
-                </div>
-              </div>
-            </div>
-          </div>
+      <!--==================== SERVICES SECTION ====================-->
+      <section class="services section" id="service"></section>
 
-          <div class="col-12 col-md-4">
-            <div class="card h-100 w-100">
-              <img
-                src="projects/Weight Convert/picture/logo.png"
-                alt=""
-                class="card-img-top img-fluid"
-                style="object-fit: cover; height: 100px"
-              />
-              <div class="card-body" style="padding: 4px">
-                <div class="card-title">
-                  <p style="padding-left: 10px">
-                    <strong>Weight Converter</strong>
-                  </p>
-                  <p class="card-text text-center" style="font-size: 12px">
-                    This project will convert your weight!
-                  </p>
-                  <a href="projects/Weight Convert/index.html" class="btn"
-                    >View ↗</a
-                  >
-                </div>
-              </div>
-            </div>
-          </div>
+      <!--==================== SKILLS SECTION ====================-->
+      <section class="skills section" id="skills"></section>
 
-          <div class="col-12 col-md-4">
-            <div class="card h-100 w-100">
-              <img
-                src="projects/Grandmart/logo.png"
-                alt=""
-                class="card-img-top img-fluid"
-                style="object-fit: cover; height: 100px"
-              />
-              <div class="card-body" style="padding: 4px">
-                <div class="card-title">
-                  <p style="padding-left: 10px">
-                    <strong>Grandmart</strong>
-                  </p>
-                  <p class="card-text text-center" style="font-size: 12px">
-                    You can explore in this website project!
-                  </p>
-                  <a href="projects/Grandmart/index.html" class="btn">View ↗</a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <br />
-      <!-- My education -->
-      <hr color="black" size="5px" />
-      <div
-        class="container lang"
-        style="
-          background-color: rgb(179, 245, 234);
-          padding: 15px;
-          border-radius: 20px;
-        "
-      >
-        <div id="combine">
-          <h2 class="text-center">Languages</h2>
-          <!-- first -->
-          <div class="card">
-            <div class="card-header">
-              <a
-                href="#one"
-                class="btn"
-                data-bs-toggle="collapse"
-                style="font-size: 18px"
-                >Khmer
-                <img
-                  alt="United States"
-                  style="width: 25px"
-                  src="https://purecatamphetamine.github.io/country-flag-icons/3x2/KH.svg"
-                />
-              </a>
-            </div>
+      <!--==================== TESTIMONIALS SECTION ====================-->
+      <section class="testimonials section"></section>
 
-            <div id="one" class="collapse" data-bs-parent="#combine">
-              <div class="card-body">
-                <span>សួស្តីអ្នកទាំងអស់គ្នា!</span>
-                <br />
-                <span>ខ្ញុំសូមអរគុណដែលចូលមើលគេហទំព័ររបស់ខ្ញុំ!</span>
-              </div>
-            </div>
-          </div>
-          <!-- second -->
-          <div class="card">
-            <div class="card-header">
-              <a
-                href="#two"
-                class="btn"
-                data-bs-toggle="collapse"
-                style="font-size: 18px"
-                >English
-                <img
-                  alt="United States"
-                  style="width: 25px"
-                  src="https://purecatamphetamine.github.io/country-flag-icons/3x2/US.svg"
-                />
-              </a>
-            </div>
+      <!--==================== CONTACT SECTION ====================-->
+      <section class="contact section" id="contact"></section>
+    </main>
 
-            <div id="two" class="collapse" data-bs-parent="#combine">
-              <div class="card-body">
-                <span>Hello everyone! </span>
-                <br />
-                <span>Thanks you for visiting my website!</span>
-              </div>
-            </div>
-          </div>
-          <!-- third -->
-          <div class="card">
-            <div class="card-header">
-              <a
-                href="#three"
-                class="btn"
-                data-bs-toggle="collapse"
-                style="font-size: 18px"
-                >Japanese
-                <img
-                  alt="United States"
-                  style="width: 25px"
-                  src="https://purecatamphetamine.github.io/country-flag-icons/3x2/JP.svg"
-                />
-              </a>
-            </div>
-            <div id="three" class="collapse" data-bs-parent="#combine">
-              <div class="card-body">
-                <span>皆さん!こんにちは</span>
-                <br />
-                <span>見る私のウエッブサイトは度もありがとうございます!</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <hr color="black" size="5px" />
-    </div>
-    <br /><br />
+    <!--==================== FOOTER ====================-->
+    <footer class="footer"></footer>
 
-    <div id="s3" class="container contact">
-      <div class="container">
-        <h3>You can contact me by this social media below!</h3>
-        <div class="container logo d-flex justify-content-center gap-5">
-          <a href="https://t.me/longnotmaname" target="_blank"
-            ><img src="assets/telegram.png" alt="Telegram logo"
-          /></a>
-          <a href="https://www.tiktok.com/@itstheboyfrank" target="_blank"
-            ><img src="assets/tiktok.png" alt="Tiktok logo"
-          /></a>
+    <!--========== SCROLL UP ==========-->
 
-          <a
-            href="https://www.linkedin.com/in/sao-seanlong-728bb0348/"
-            target="_blank"
-            ><img src="assets/linkedin.png" alt="Linkedin logo"
-          /></a>
+    <!--=============== SCROLLREVEAL - Insert link for animations ===============-->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/scrollReveal.js/4.0.9/scrollreveal.min.js"></script>
 
-          <a href="https://wa.me/918655310996" target="_blank"
-            ><img src="assets/whatsapp.png" alt="Whatsapp logo"
-          /></a>
-        </div>
-      </div>
-    </div>
-    <div class="container" style="background-color: antiquewhite">
-      <footer class="text-center">
-        <span>© 2026 Shika Portfolio. All rights reserved.</span>
-      </footer>
-    </div>
+    <!--=============== TYPED JS - Insert link for text animations ===============-->
+    <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
 
-    <script
-      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
-      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
-      crossorigin="anonymous"
-    ></script>
+    <!--=============== SWIPER JS - Insert link for swiperjs ===============-->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+    <!--=============== EMAIL JS - Insert link to send emails ===============-->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <!--=============== MAIN JS ===============-->
+    <script src="assets/js/main.js"></script>
   </body>
 </html>
